@@ -206,6 +206,9 @@ RUN apk upgrade --no-cache \
            /usr/local/bin/yarnpkg \
            /opt/yarn-v*
 
+# Run as the image's unprivileged `node` user (uid 1000).
+USER node
+
 
 # ── Stage: facilitator ──────────────────────────────────────
 FROM runtime AS facilitator
